@@ -64,5 +64,5 @@ Data Analysis • Power BI • Data Visualization • Business Intelligence • 
 
 ## 🔗 Connect With Me
 
-If you’d like to discuss this project or explore opportunities in Data Analysis / Business Analytics, feel free to connect with me on LinkedIn: http://www.linkedin.com/in/shivanisinghrajawat
+If you’d like to discuss this project or explore opportunities in Data Analysis / Business Analytics, feel free to connect with me on LinkedIn: https://www.linkedin.com/in/tarun-tiwari-0139a7252/
  ✨
